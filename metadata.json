@@ -1,0 +1,6 @@
+{
+  "name": "Toán 10 KNTT · Bài 11: Tích vô hướng của hai vectơ",
+  "description": "Ứng dụng học tập chuyên sâu Bài 11: Tích vô hướng của hai vectơ (Toán 10 - Kết nối tri thức với cuộc sống, trang 66–70) với mô phỏng trực quan, SGK tương tác, đề kiểm tra 3 phần và gia sư AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
